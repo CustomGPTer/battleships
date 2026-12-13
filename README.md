@@ -12,10 +12,27 @@
 
 Battleships brings Quick Battle, a five-sector Campaign, Custom Battle and pass and play against the computer or a friend, with Classic and Salvo rules. Play a phone nearby over Wi-Fi, Wi-Fi Direct or Bluetooth, with encrypted turns. No accounts, no servers.
 
-- Classic and Salvo rules, Quick Battle, a five-sector Campaign and Custom Battle
-- Nearby two-player games over the same Wi-Fi, Wi-Fi Direct or Bluetooth, with a matching code to confirm and encrypted turns
-- Games can be paused and resumed
-- No accounts, no servers, no adverts, no tracking
+### Ways to play
+
+- **Quick Battle:** A fast game on a 6 by 6 board.
+- **Pass and play:** Two players taking turns on one phone.
+- **Campaign:** Five sectors to fight through, each one replayable.
+- **Custom Battle:** Choose your fleet, whether ships may touch, an optional sweep and a turn timer.
+- **Classic or Salvo:** One shot a turn, or one shot for each surviving ship.
+
+### Play a friend nearby
+
+- **Same Wi-Fi or hotspot:** Find each other automatically, or type the other phone's local address.
+- **Wi-Fi Direct and Bluetooth:** Play with no router at all.
+- **Confirm the code:** Both phones show the same code before the game starts, and turns are encrypted.
+- **Pause and reconnect:** Either player can pause, and a dropped connection is retried.
+
+### Made to last
+
+- **Save and resume:** Unfinished offline games, even part-way through placing ships, carry on from the home screen.
+- **Fair timers:** The computer plays to the same turn timer as you.
+- **Accessible:** Screen reader focus, keyboard support and a reduced-motion setting.
+- **Share the app:** Send the app to a friend's phone with Android's share sheet.
 
 ## Download the Battleships APK
 
